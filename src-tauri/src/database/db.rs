@@ -15,6 +15,10 @@ pub fn init_db(db_path: &Path) -> Result<Connection, rusqlite::Error> {
     conn.execute_batch(SCHEMA.pragmas)?;
     conn.execute_batch(SCHEMA.roles)?;
     conn.execute_batch(SCHEMA.users)?;
+    conn.execute_batch(SCHEMA.transactions)?;
+    conn.execute_batch(SCHEMA.transaction_splits)?;
+    conn.execute_batch(SCHEMA.payment_allocations)?;
+    conn.execute_batch(SCHEMA.transaction_indexes)?;
 
     seed_default_roles(&conn)?;
     dev_end!(timer, "Schemas & default roles ready");

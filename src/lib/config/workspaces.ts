@@ -25,8 +25,8 @@ export const WORKSPACES: Record<string, WorkspaceConfig> = {
         defaultRoute: "/",
         nav: [
             { label: "Dashboard", href: "/", icon: "home" },
-            { label: "Transactions", href: "/transactions", icon: "wallet" },
-            { label: "Plan Monitoring", href: "/plan-monitoring", icon: "target", badgeCount: 3 },
+            { label: "Transactions", href: "/transactions", icon: "wallet", badgeCount: 1  },
+            { label: "Plan Monitoring", href: "/plan-monitoring", icon: "target"},
             { label: "Planner", href: "/planner", icon: "calendar" },
             { label: "Notes", href: "/notes", icon: "note" },
         ],
